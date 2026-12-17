@@ -1,5 +1,7 @@
 # KUgentica — Spring Boot バックエンド
 
+> 本READMEは日本語版です。ご確認のほどよろしくお願いいたします。
+
 [Original](./README.original.md)
 
 若者向け政策支援アプリ「청년알리미E」のREST APIサーバーです。政策・センター情報、ユーザー認証、お気に入り、カレンダー、会話履歴およびFCM通知のデータを管理します。
